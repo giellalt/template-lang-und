@@ -98,6 +98,10 @@ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z !!≈ @CODE@
 
 !! ## Inflectional analysis symbols
 
+!! ### Adjective comparison (consider whether this is inflection or derivation in your language)
++Pos     !!≈ * **@CODE@** Positive
++Comp    !!≈ * **@CODE@** Comparative
++Superl  !!≈ * **@CODE@** Superlative
 
 !! ### Tags for Case and Number Inflection
 +Sg   !!≈ * **@CODE@** Singular
@@ -109,6 +113,8 @@ A B C D E F G H I J K L M N O P Q R S T U V W X Y Z !!≈ @CODE@
 +Acc     !!≈ * **@CODE@** Accusative
 +Ill     !!≈ * **@CODE@** Illative
 +Loc     !!≈ * **@CODE@** Locative
++Ela     !!≈ * **@CODE@** Elative
++Ine     !!≈ * **@CODE@** Inessive
 +Com     !!≈ * **@CODE@** Comitative
 +Ess     !!≈ * **@CODE@** Essive
 
