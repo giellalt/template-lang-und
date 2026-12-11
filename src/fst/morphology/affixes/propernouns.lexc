@@ -1,16 +1,11 @@
 !! Proper noun inflection
 !  ----------------------
 !! The __UNDEFINED__ language proper nouns inflect in the same cases as regular
-!! nouns, but perhaps with a colon (':') as separator.
+!! nouns
 
 LEXICON ProperNounCases
-+N+Prop:%:   Cases  ;
-+N+Prop:%:   Cases  ;
-+N+Prop:%:   Cases  ;
-+N+Prop:%:   Cases  ;
-+N+Prop:%:   Cases  ;
-+N+Prop:%:   Cases  ;
-        -    Nouns  ; ! perhaps compounding
++Prop:   Cases  ;
++Prop:-  Nouns  ; ! perhaps compounding
 
 ! vim: set ft=xfst-lexc:
 

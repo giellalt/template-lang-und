@@ -3,12 +3,12 @@
 !! The __UNDEFINED__ language nouns inflect in number and cases.
 
 LEXICON Cases
- +N+Sg+Nom:0   #     ;
- +N+Pl+Nom:i   #     ;
- +N+Sg+Acc:at  #     ;
- +N+Pl+Acc:iat #     ;
- +N+Sg+Loc:as  #     ;
- +N+Pl+Loc:ias #     ;
+ +Sg+Nom:0   #     ;
+ +Pl+Nom:i   #     ;
+ +Sg+Acc:at  #     ;
+ +Pl+Acc:iat #     ;
+ +Sg+Loc:as  #     ;
+ +Pl+Loc:ias #     ;
          #:0   Nouns ; ! Normally going via a R lexicon adding compound tags.
 
 ! vim: set ft=xfst-lexc:

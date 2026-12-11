@@ -8,7 +8,7 @@
     },
     "adjectives": {
         "lexcfile": "@abs_srcdir@/../stems/adjectives.lexc",
-        "lemmatags": ["+A+Sg+Nom"]
+        "lemmatags": ["+A+Pos+Sg+Nom"]
     },
     "propernouns": {
         "lexcfile": "@abs_srcdir@/../stems/propernouns.lexc",
