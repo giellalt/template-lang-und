@@ -7,7 +7,7 @@
 #
 # Target template:
 #
-# analyser-speller-gt-norm.%: analyser-speller-gt-norm.tmp.%
+# generator-speller-gt-norm.%: .generated/generator-speller-gt-norm.tmp.%
 #	build rules
 
 
