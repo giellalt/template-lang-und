@@ -362,9 +362,7 @@ AC_SUBST(CYGWINJAVAPATH)
 # Check for SubEthaEdit/see
 AC_PATH_PROG([SEE], [see], [], [$PATH$PATH_SEPARATOR$with_see])
 
-# Check for grammar checker validation tool:
-AC_PATH_PROG([DIVVUN_VALIDATE_SUGGEST], [divvun-validate-suggest], [no], [$PATH$PATH_SEPARATOR$with_divvun_validate_suggest])
-# Check for grammar checker (for self-test)
+# Check for legacy libdivvun grammar checker (optional fallback when divvun-runtime is absent):
 AC_PATH_PROG([DIVVUN_CHECKER], [divvun-checker], [no], [$PATH$PATH_SEPARATOR$with_divvun_checker])
 
 # Check for divvun-runtime:
@@ -695,12 +693,9 @@ gt_ARG_ENABLE_ALIAS([grammarchecker], [grammarcheckers],
 AS_IF([test "x$enable_grammarchecker" = "xyes" -a "x$gt_prog_vislcg3" = "xno"],
       [enable_grammarchecker=no
        gt_MSG_ERROR([vislcg3 missing or too old - required for the grammar checker])],
-      [AS_IF([test "x$enable_grammarchecker" = "xyes" -a "x$DIVVUN_VALIDATE_SUGGEST" = "xno"],
+      [AS_IF([test "x$enable_grammarchecker" = "xyes" -a "x$DIVVUN_RUNTIME" = "xfalse" -a "x$DIVVUN_CHECKER" = "xno"],
           [enable_grammarchecker=no
-           gt_MSG_ERROR([divvun-validate-suggest required for building grammar checkers])])]
-      [AS_IF([test "x$enable_grammarchecker" = "xyes" -a "x$DIVVUN_CHECKER" = "xno"],
-          [enable_grammarchecker=no
-           gt_MSG_ERROR([divvun-checker required for testing grammar checkers])])])
+           gt_MSG_ERROR([divvun-runtime (or legacy divvun-checker) required for grammar checkers])])])
 AS_IF([test "x$enable_ci" = "xyes" -a "x$enableval" = "x"], [enable_grammarchecker=no])
 AM_CONDITIONAL([WANT_GRAMCHECK], [test "x$enable_grammarchecker" != xno])
 enableval=''
